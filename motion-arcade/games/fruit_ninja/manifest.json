@@ -1,0 +1,13 @@
+{
+  "id": "fruit_ninja",
+  "name": "Fruit Ninja",
+  "description": "Slice flying fruit with fast hand swipes while avoiding bombs.",
+  "tracking_mode": "hand",
+  "required_gestures": ["swipe"],
+  "instructions": [
+    "Hold one hand clearly inside the webcam frame.",
+    "Swipe quickly across the screen to slice fruit."
+  ],
+  "entry_class": "FruitNinjaGame",
+  "status": "placeholder"
+}

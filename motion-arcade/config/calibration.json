@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "neutral_posture": {
+    "shoulder_center_x": 0.5,
+    "shoulder_center_y": 0.38,
+    "hip_center_y": 0.62,
+    "torso_height": 0.24
+  },
+  "reach": {
+    "arm_span_norm": 0.65,
+    "comfortable_top_y": 0.15,
+    "comfortable_bottom_y": 0.85
+  },
+  "thresholds": {
+    "jump_threshold": 0.08,
+    "crouch_threshold": 0.1,
+    "lean_threshold": 0.09,
+    "lane_shift_threshold": 0.14,
+    "pinch_threshold": 0.05,
+    "swipe_velocity_threshold": 1.25,
+    "tap_velocity_threshold": 0.85
+  }
+}

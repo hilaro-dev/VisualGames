@@ -1,0 +1,13 @@
+{
+  "id": "cut_the_rope",
+  "name": "Cut the Rope",
+  "description": "Cut suspended ropes with precision swipes or pinches to feed the candy.",
+  "tracking_mode": "hand",
+  "required_gestures": ["swipe", "pinch"],
+  "instructions": [
+    "Show your dominant hand clearly in the camera frame.",
+    "Swipe or pinch across a rope segment to cut it cleanly."
+  ],
+  "entry_class": "CutTheRopeGame",
+  "status": "placeholder"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "subway_surfers",
+  "name": "Subway Surfers",
+  "description": "Dodge oncoming trains with full-body lane shifts, jumps, and crouches.",
+  "tracking_mode": "pose",
+  "required_gestures": ["lane_shift", "jump", "crouch"],
+  "instructions": [
+    "Step back until your shoulders and hips are visible in the frame.",
+    "Shift left/right to change lanes, jump to clear barriers, and crouch to roll under."
+  ],
+  "entry_class": "SubwaySurfersGame",
+  "status": "placeholder"
+}

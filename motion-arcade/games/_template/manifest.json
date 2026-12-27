@@ -1,0 +1,13 @@
+{
+  "id": "template_game",
+  "name": "Template Game",
+  "description": "Copy games/_template/ and update this manifest to register a new game.",
+  "tracking_mode": "hand",
+  "required_gestures": ["swipe", "pinch"],
+  "instructions": [
+    "Step back until your hand or body is clearly visible in the camera frame.",
+    "Perform the required calibration gesture to unlock Start Game."
+  ],
+  "entry_class": "TemplateGame",
+  "status": "template"
+}

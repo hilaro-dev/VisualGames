@@ -1,0 +1,13 @@
+{
+  "id": "jetpack_joyride",
+  "name": "Jetpack Joyride",
+  "description": "Raise your hand or jump to fire the jetpack and dodge zappers.",
+  "tracking_mode": "hybrid",
+  "required_gestures": ["hand_raise", "jump"],
+  "instructions": [
+    "Keep your upper body or hand visible in the webcam frame.",
+    "Raise your hand above shoulder height to thrust upward; lower it to descend."
+  ],
+  "entry_class": "JetpackJoyrideGame",
+  "status": "placeholder"
+}

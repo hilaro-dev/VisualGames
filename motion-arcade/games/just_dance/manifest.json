@@ -1,0 +1,13 @@
+{
+  "id": "just_dance",
+  "name": "Just Dance",
+  "description": "Future pose-matching rhythm game using cosine similarity against a beat timeline.",
+  "tracking_mode": "pose",
+  "required_gestures": ["pose_snapshot"],
+  "instructions": [
+    "Step back until your full body from head to ankles fits comfortably in view.",
+    "Mirror the on-screen target pose silhouettes in time with the beat."
+  ],
+  "entry_class": "JustDanceGame",
+  "status": "planned"
+}

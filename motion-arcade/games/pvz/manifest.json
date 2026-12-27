@@ -1,0 +1,13 @@
+{
+  "id": "pvz",
+  "name": "Plants vs. Zombies",
+  "description": "Hover to aim on the lawn grid and pinch to collect sun or plant defenses.",
+  "tracking_mode": "hand",
+  "required_gestures": ["hover", "pinch"],
+  "instructions": [
+    "Move your index fingertip to steer the lawn cursor.",
+    "Pinch to collect falling sun, select seed packets, and place plants."
+  ],
+  "entry_class": "PlantsVsZombiesGame",
+  "status": "placeholder"
+}

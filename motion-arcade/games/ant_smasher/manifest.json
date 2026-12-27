@@ -1,0 +1,13 @@
+{
+  "id": "ant_smasher",
+  "name": "Ant Smasher",
+  "description": "Tap scurrying ants with fast index-finger pokes while sparing bees.",
+  "tracking_mode": "hand",
+  "required_gestures": ["tap", "hover"],
+  "instructions": [
+    "Point your index finger toward the webcam frame.",
+    "Make quick forward tap motions over moving targets."
+  ],
+  "entry_class": "AntSmasherGame",
+  "status": "placeholder"
+}

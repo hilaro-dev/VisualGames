@@ -1,0 +1,13 @@
+{
+  "id": "angry_birds",
+  "name": "Angry Birds",
+  "description": "Pinch to grab the slingshot, pull back to aim, and release to launch.",
+  "tracking_mode": "hand",
+  "required_gestures": ["pinch", "hover"],
+  "instructions": [
+    "Hover your hand near the slingshot pouch.",
+    "Pinch thumb and index finger to pull back, then release to fire."
+  ],
+  "entry_class": "AngryBirdsGame",
+  "status": "placeholder"
+}

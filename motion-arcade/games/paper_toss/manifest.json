@@ -1,0 +1,13 @@
+{
+  "id": "paper_toss",
+  "name": "Paper Toss",
+  "description": "Flick paper balls upward into the bin while compensating for wind.",
+  "tracking_mode": "hand",
+  "required_gestures": ["swipe"],
+  "instructions": [
+    "Hold your hand near the lower center of the camera frame.",
+    "Flick upward in the direction you want to throw."
+  ],
+  "entry_class": "PaperTossGame",
+  "status": "placeholder"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "doodle_jump",
+  "name": "Doodle Jump",
+  "description": "Bounce ever higher by leaning left or right (or tilting your palm).",
+  "tracking_mode": "hybrid",
+  "required_gestures": ["lean", "jump"],
+  "instructions": [
+    "Center your shoulders or hand in the frame to calibrate neutral.",
+    "Lean left and right to steer across rising platforms."
+  ],
+  "entry_class": "DoodleJumpGame",
+  "status": "placeholder"
+}

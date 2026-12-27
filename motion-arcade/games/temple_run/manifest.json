@@ -1,0 +1,13 @@
+{
+  "id": "temple_run",
+  "name": "Temple Run",
+  "description": "Sprint through ancient paths using leans/turns, jumps, and slides.",
+  "tracking_mode": "pose",
+  "required_gestures": ["lean", "lane_shift", "jump", "crouch"],
+  "instructions": [
+    "Stand centered so your full torso and shoulders stay inside the guide.",
+    "Lean or step to steer/turn, jump over roots, and crouch to slide under arches."
+  ],
+  "entry_class": "TempleRunGame",
+  "status": "placeholder"
+}
